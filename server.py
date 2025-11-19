@@ -66,5 +66,8 @@ def user_feedback(
     """Request user feedback for a given project directory and summary"""
     return launch_feedback_ui(first_line(project_directory), first_line(summary))
 
-if __name__ == "__main__":
+def main():
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
